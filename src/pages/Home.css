@@ -1,0 +1,12 @@
+.avatar-container {
+  display: flex;
+  justify-content: center;
+  margin-top: 20px;
+}
+
+.foto-perfil {
+  width: 150px !important;
+  height: 150px !important;
+  border-radius: 8px;
+  border: 2px solid #ffb938;
+}

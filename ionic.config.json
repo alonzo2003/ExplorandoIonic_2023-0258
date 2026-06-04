@@ -1,0 +1,7 @@
+{
+  "name": "my-app-2",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "react-vite"
+}
