@@ -40,7 +40,7 @@ const Experiencia: React.FC = () => {
             {}
             <div className="video-responsive">
               <iframe
-                src="https://youtu.be/GNx_Y3uXinU" // 
+                src="https://youtube.com/embed/GNx_Y3uXinU" // 
                 title="Experiencia Personal"
                 frameBorder="0"
                 allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
